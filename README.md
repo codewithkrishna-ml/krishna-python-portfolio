@@ -1,114 +1,110 @@
 # Hi, I'm Krishna Raykwar 👋
 
-> **I'm Krishna** — a Python developer who loves building structured object-oriented systems, stateful workflows, and zero-dependency data tools from scratch. Across **100 Days of Code**, I engineered **26+ real-world Python applications** — not just toy scripts, but complete systems with real rules, state transitions, and persistence. Right now, I'm leveling up in **DSA (NeetCode)** and **Data Manipulation with NumPy & Pandas**.
+> **I'm Krishna** — a Python developer who loves building structured object-oriented systems, stateful workflows, and zero-dependency data tools from scratch. What started as **100 Days of Code** grew into **27 real-world Python applications** — ranging from multi-class OOP engines and terminal simulators to a Tkinter GUI chess game and a full-stack web billing dashboard (`SubFlow Pro`) served right from Python. Right now, I'm sharpening my edge in **DSA (NeetCode)** and **Data Manipulation with NumPy & Pandas**.
 
 [![🌐 Portfolio Website](https://img.shields.io/badge/🌐_Live_Portfolio-krishna--raykwar--python--systems--portfolio.ai.studio-0A66C2?style=for-the-badge)](https://krishna-raykwar-python-systems-portfolio.ai.studio)
 [![💼 LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Krishna_Raykwar-0077B5?style=for-the-badge)](https://www.linkedin.com/in/krishna-raykwar-246b39445)
 
 ---
 
-## 🌐 Live Portfolio Showcase
+## 🌐 Live Portfolio Website
 
-Want to browse my work on the web? Check out my live portfolio site here:  
+Want to explore my work interactively on the web? Visit my portfolio here:  
 👉 **[krishna-raykwar-python-systems-portfolio.ai.studio](https://krishna-raykwar-python-systems-portfolio.ai.studio)**
 
 ---
 
 ## ⭐ Flagship Systems (The Heavy Hitters)
 
-These are the projects where architecture, state logic, security/serialization, or GUI really shine:
+Out of all **27 projects** in my codebase, these are the ones that push architecture, state handling, web/GUI rendering, and domain logic the furthest:
 
-### 1. Smart Chess Engine
-- **Stack & Core:** `Python` • `Tkinter GUI Canvas` • `Capture-Prioritizing AI`
-- An interactive chess board with a custom Tkinter Canvas and an AI opponent that evaluates and prioritizes captures. Built to bring visual board state, move rules, and decision logic together under one roof.
+### 1. SubFlow Pro — Billing & Revenue OS
+- **Highlights:** `6-Class OOP Engine` • `ThreadingHTTPServer + Web UI` • `18% GST & Retry Logic` • `JSON Persistence + CSV Export`
+- A recurring subscription and billing engine paired with a built-in browser dashboard (`HTML/CSS/JS` served via Python's `ThreadingHTTPServer`). Handles masked Card/UPI payment methods, expiry checks, `PAST_DUE` retry counters, plan switching, pause/resume/cancel lifecycles, and automatic state saving.
 
-### 2. ShadowLock Credentials Vault
-- **Stack & Core:** `Python` • `Password Strength Logic` • `Zero-Dependency Text Serialization`
-- A local password vault built from scratch without relying on external frameworks—featuring credential strength checks and custom text serialization for clean local storage.
+### 2. Smart Chess Game
+- **Highlights:** `Tkinter GUI Canvas` • `Piece Rule Engine` • `Capture-Prioritizing AI`
+- An interactive desktop chess game with a custom `8x8` board canvas, turn indicators, move/path validation across all six piece types, and a computer opponent (`ComputerPlayer`) that prioritizes capture moves when available.
 
-### 3. WealthMatrix Budget Tracker
-- **Stack & Core:** `Python OOP` • `Hard Relational Composition` • `Overdraft Protection`
-- A personal finance engine designed around hard relational composition so overdraft transactions get blocked at the architectural level instead of slipping through.
+### 3. Stock Market Trading & Portfolio Simulator
+- **Highlights:** `Live Price Fluctuation` • `Weighted Average Buy Price` • `Realized/Unrealized PnL & Net Worth`
+- Simulates daily percentage price swings across market tickers, recalculates average buy cost on additional purchases, tracks holdings, and computes total net worth (`cash + portfolio value`).
 
-### 4. Stock Market & Portfolio Simulator
-- **Stack & Core:** `Python OOP` • `Price Fluctuation Engine` • `Cost Basis & Net Worth`
-- Simulates market price movements, automatically computes average buying cost, and keeps persistent track of net worth as positions change.
+### 4. WealthMatrix
+- **Highlights:** `Budget Composition` • `Overdraft Protection` • `Expense & Income Ledger`
+- A personal finance tracker linking `User`, `Expense`, and `BudgetManager` so expenses exceeding the available balance are blocked before corrupting state.
 
-### 5. LogiMatrix (Warehouse Management)
-- **Stack & Core:** `Python OOP` • `Supplier Relational Mapping` • `Low-Stock Alerts (<= 5)`
-- A multi-tier inventory system linking suppliers to stock levels, with automated alerts whenever inventory drops to `5` units or fewer.
+### 5. LogiMatrix (Warehouse & Supply Chain Management)
+- **Highlights:** `Inventory + Supplier Mapping` • `Low-Stock Alerts (<= 5)` • `CSV & JSON Export`
+- Manages products, suppliers, stock dispatches, and restocking workflows with automatic low-stock warnings (`<= 5` units) and persistent CSV/JSON exports.
 
-### 6. Smart Vending Machine
-- **Stack & Core:** `Python OOP` • `Hardware State Machine` • `Exact Change & Stock Guards`
-- Models a real vending machine state flow—handling currency tallying, out-of-stock guards, and exact balance return algorithms without edge-case slip-ups.
+### 6. ShadowLock Credentials Vault
+- **Highlights:** `Master Password Gate` • `Password Strength Validator` • `Custom CSV & JSON Serialization`
+- A local credential vault with master-key unlock state, password strength checks (length, digit, symbol), masked/unmasked retrieval, and custom serialization.
 
 ### 7. GoRide Core (Ride-Sharing Simulator)
-- **Stack & Core:** `Python OOP` • `Multi-Level Inheritance` • `Polymorphic Pricing`
-- Structures riders, drivers, and users through multi-level inheritance (`Rider/Driver → User`) paired with vehicle descriptors and polymorphic fare calculation.
+- **Highlights:** `Multi-Level Inheritance` • `Polymorphic Fare Engine` • `Rider & Driver State`
+- Models `Rider` and `Driver` inheriting from `User`, wallet balance checks before ride booking, driver availability states, and polymorphic fare calculation across `Bike`, `Sedan`, and `SUV`.
 
 ---
 
-## 🛠️ What I Build With
+## 🛠️ Tech Stack & Engineering Pillars
 
-- **Languages:** Python (OOP, System Architecture), SQL
-- **Data Manipulation:** NumPy (Arrays, Matrix Math), Pandas (Data Ingestion, Cleaning & Analysis)
-- **Engineering Concepts:** Inheritance, Polymorphism, Encapsulation, Composition, State Machines, Regex (`re`), DSA (NeetCode Practice)
-- **Storage & Tooling:** Native File I/O, JSON Storage Trees, CSV Parsers, Tkinter, Git, GitHub
+- **Languages:** Python (OOP, System Design, State Workflows), SQL
+- **Data Libraries:** NumPy (Arrays, Matrix Math), Pandas (Data Ingestion, Cleaning & Analysis)
+- **Core Concepts:** Inheritance, Polymorphism, Encapsulation, Composition, State Machines, Regex (`re`), DSA (NeetCode Practice)
+- **Persistence & Interfaces:** Native File I/O, JSON & CSV Serialization, `tkinter` GUI, Python `http.server` Web UI, Git & GitHub
 
 ---
 
-## 📂 Complete 26-Project Engineering Breakdown
+## 📂 Complete 27-Project Engineering Catalog
 
-Every single project below was built with clear classes, rules, and state handling—not copied snippets:
+Every project below lives in my Python engineering journey—built with real classes, edge-case checks, and interactive flows:
 
-### 🏦 Financial & Banking Systems
-- **Stock Market & Portfolio Simulator:** Live price fluctuation engine, automated average buying cost tracking, and persistent net worth calculation.
-- **WealthMatrix Budget Tracker:** Personal finance engine using hard relational composition to immediately block overdraft transactions.
-- **Insurance Claim Manager:** Dynamic policy creation with cross-referenced client mapping and stateful claim validation workflows.
-- **ATM Transaction Simulator:** Terminal banking interface with live balance updates and stateful PIN validation locks.
-- **Bank Account Management System:** Account registry enforcing strict data isolation through getter/setter boundaries.
+### 🏦 Finance, Trading & Billing
+1. **SubFlow Billing Engine (`SubFlow Pro`):** Subscription lifecycle engine with masked payment methods, expiry validation, automated retries, 18% GST invoicing, JSON state persistence, CSV export, and a browser UI.
+2. **Stock Market Trading & Portfolio Simulator:** Market price simulator with average buying cost math, portfolio valuation, PnL calculation, and net worth tracking.
+3. **WealthMatrix:** Personal budget and expense manager with balance checks, income additions, and expense history.
+4. **Insurance Claim Management System:** Customer, policy, and claim workflow supporting coverage checks, claim approval/rejection, and remaining coverage updates.
+5. **Banking System (`BankAccount`):** Encapsulated account class protecting balance and PIN state with deposit, withdrawal, and balance lookup methods.
+6. **ATM Machine Simulator:** Interactive console ATM supporting PIN verification, deposits, withdrawals, PIN changes, and balance tracking.
 
-### 📦 Supply Chain, Retail & Hardware Logic
-- **LogiMatrix (Warehouse Management):** Multi-tier inventory system with relational supplier mapping and automated low-stock alerts (`<= 5` units).
-- **Cloud Kitchen & Restaurant Billing:** Stateful order pipeline (`Received → Cooking → Billed`) with custom tax and discount calculations.
-- **Smart Parking & EV Charging System:** Station controller handling conditional EV charger slot allocation and live occupancy tracking.
-- **E-Commerce Shopping Cart:** Relational cart engine with real-time catalog validation, stock syncs, and formatted checkout receipts.
-- **Smart Vending Machine:** Hardware state machine managing coin/currency counting, stock guards, and exact balance return logic.
+### 📦 Supply Chain, Retail, Booking & Smart Spaces
+7. **LogiMatrix (Warehouse & Supply Chain):** Product and supplier management with stock dispatch, restocking, low-stock alerts (`<= 5`), tabular view, and CSV/JSON export.
+8. **Cloud Kitchen / Restaurant Billing System:** Menu, order, and kitchen workflow (`Received → Cooking → Ready → Billed`) with 5% GST, percentage discounts, and daily revenue tracking.
+9. **Smart Parking & EV Charging System:** Spot allocation by vehicle type and EV charger availability, active charging session tracking, and combined parking + EV billing.
+10. **E-Commerce Shopping Cart System:** Product catalog and cart manager handling stock validation, quantity updates, and bill calculation.
+11. **Smart Vending Machine:** Slot-based vending system (`A1`, `B1`, etc.) with money insertion, stock checks, item dispensing, and change return.
+12. **Digital Movie Ticket Booking:** Showtime schedule and 2D seat matrix (`rows x cols`) preventing double-booking with formatted ticket confirmation.
+13. **Virtual Garage & Vehicle System:** Base `Vehicle` class with `Car` and `Bike` subclasses overriding acceleration behavior inside a `Garage` collection.
 
-### 🏛️ Dispatch, Booking & Transport
-- **GoRide Core (Ride-Sharing Simulator):** Multi-level inheritance design (`Rider/Driver → User`), vehicle descriptors, and polymorphic pricing.
-- **Digital Movie Ticket Booking:** Multidimensional list matrix managing theater seating, tiered pricing, and anti-overwrite booking locks.
-- **Virtual Garage & Vehicle System:** Depot model with custom subclass attributes (`Doors`, `Ignition`) and overridden parent methods.
+### 🎓 Education, Health & Enterprise Systems
+14. **University & Student Management System:** `Person` base class extended by `Student` and `Professor`, with course seat limits, professor assignment, grading, and credit-weighted CGPA calculation.
+15. **Online Examination System:** Role-based login for `Teacher` and `Student` to create exams, add multiple-choice questions, attempt tests, and review past scores.
+16. **Learning Progress Tracker (`LearnMatrix`):** Student tracker with regex email validation, duplicate email checks, course progress percentages, formatted matrix table, and CSV/JSON export.
+17. **Online Course / LMS System:** Course creation, duplicate-safe student enrollment, roster inspection, and CSV ledger export.
+18. **EduTrack (`Student-Performance-Tracker`):** Evaluates student averages and attendance to flag learners needing improvement (`avg < 50` or `attendance < 75`).
+19. **Hospital Patient & Doctor Management System:** Registers patients and doctors, manages doctor availability, schedules/cancels appointments, and displays full system records.
+20. **Payroll & Attendance System:** Tracks employee profiles, `P/A` attendance, pro-rata monthly salary (`base_salary / 30 * present_days`), tabular dashboard, and CSV export.
+21. **Recruitment & Job Portal System:** Job posting creation, closing postings, minimum experience check (`>= 1` year), applicant tracking, and CSV export.
+22. **School Library Management System:** `Book` and `Library` classes tracking availability (`is_issued`), book issuance, and duplicate/missing book error handling.
+23. **Library Management System:** Interactive borrow/return console system managing available book lists and student requests.
 
-### 🎓 Academic, Medical & Institutional Portals
-- **University Management System:** Hierarchical inheritance managing faculty, student records, and course seat capacities.
-- **LMS Course Manager:** Dynamic course builder with duplicate-protected enrollments and zero-dependency persistence.
-- **Learning Progress Tracker:** Progress engine using compiled Regex (`re`) for duplicate filtering with CSV and JSON exports.
-- **EduTrack-OOP:** Academic evaluator with automated risk flags for scores below `50%` or attendance below `75%`.
-- **Online Examination Portal:** Time-delayed, role-based exam system separating Teacher question templates from Student testing flows.
-- **Hospital Administration Console:** Relational hub linking doctors, patient diagnoses, and appointment slots via object references.
-
-### 📚 Enterprise Utilities & Resource Databases
-- **Recruitment & Job Portal Simulator:** Role-based platform separating Recruiter and Candidate workflows with live job registries.
-- **Payroll & Attendance Tracker:** Corporate engine calculating pro-rata day payouts with aligned tabular grid terminal outputs.
-- **School Library Catalog System:** Catalog tracker mapping loan histories and availability across books and student cards.
-- **Library Management (General):** Database-style engine managing inventory allocations, loan updates, and membership transactions.
-
-### 🎮 Strategy Games & Security Tools
-- **Smart Chess Engine:** Interactive chess game built with a custom Tkinter GUI Canvas and a capture-prioritizing AI opponent.
-- **ShadowLock Credentials Vault:** Local password vault featuring strength checks and zero-dependency text serialization from scratch.
-- **Simple Python Calculator:** Fast multi-operation terminal arithmetic engine.
+### 🎮 Games, Security & Utilities
+24. **Smart Chess Game:** Full `tkinter` GUI chess board with piece movement rules, capture-prioritizing AI (`ComputerPlayer`), and win detection.
+25. **ShadowLock:** Password vault with master password unlock, password strength validation, masked password reveal option, and CSV/JSON export.
+26. **Simple Python Calculator:** Quick terminal calculator performing addition, subtraction, multiplication, and division.
 
 ---
 
 ## 🎯 Current Focus
 
-- Sharpening algorithmic thinking and time/space complexity analysis through **DSA on NeetCode**.
+- Refining algorithmic problem-solving and time/space complexity analysis through **DSA on NeetCode**.
 - Building practical data cleaning, exploratory data analysis (EDA), and numerical workflows with **NumPy** and **Pandas**.
 
 ---
 
-## 📫 Let's Connect
+## 📫 Connect With Me
 
 - **Live Portfolio:** [krishna-raykwar-python-systems-portfolio.ai.studio](https://krishna-raykwar-python-systems-portfolio.ai.studio)
 - **LinkedIn:** [linkedin.com/in/krishna-raykwar-246b39445](https://www.linkedin.com/in/krishna-raykwar-246b39445)
