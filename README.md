@@ -1,13 +1,11 @@
 # 🐍 Python Systems Portfolio — Krishna Raykwar
 
 [![Live Portfolio](https://img.shields.io/badge/Live-Portfolio_Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://krishna-raykwar-python-systems-portfolio.ai.studio)
-[![GitHub](https://img.shields.io/badge/GitHub-codewithkrishna--ml-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codewithkrishna-ml)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna_Raykwar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-raykwar-246b39445)
 
 > **Python Developer | OOP & System Design | Data Manipulation (NumPy, Pandas)**
 
 A portfolio showcasing **26+ real-world Python applications** engineered from scratch with clean Object-Oriented Architecture, state management, and zero-dependency file persistence. Built as part of completing **100 Days of Code**.
-
 ---
 
 ## 🛠️ Technical Skills
@@ -72,5 +70,4 @@ A portfolio showcasing **26+ real-world Python applications** engineered from sc
 ## 📫 Connect With Me
 
 - **Live Portfolio:** [krishna-raykwar-python-systems-portfolio.ai.studio](https://krishna-raykwar-python-systems-portfolio.ai.studio)
-- **GitHub:** [github.com/codewithkrishna-ml](https://github.com/codewithkrishna-ml)
 - **LinkedIn:** [linkedin.com/in/krishna-raykwar-246b39445](https://www.linkedin.com/in/krishna-raykwar-246b39445)
