@@ -1,0 +1,97 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedOwner() {
+      return isSignedIn()
+        && request.auth.token.email == 'rajnisunil756@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    function isValidInquirySchema(data) {
+      return data.keys().hasAll([
+          'senderName',
+          'senderEmail',
+          'companyOrRole',
+          'topic',
+          'message',
+          'status',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'senderName',
+          'senderEmail',
+          'companyOrRole',
+          'topic',
+          'message',
+          'status',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.senderName is string
+        && data.senderName.size() >= 1
+        && data.senderName.size() <= 80
+        && data.senderEmail is string
+        && data.senderEmail.size() >= 5
+        && data.senderEmail.size() <= 120
+        && data.senderEmail.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$')
+        && data.companyOrRole is string
+        && data.companyOrRole.size() <= 100
+        && data.topic is string
+        && data.topic in ['Hire / Internship', 'Open-Source Collab', 'Code Feedback', 'Say Hello']
+        && data.message is string
+        && data.message.size() >= 5
+        && data.message.size() <= 2000
+        && data.status is string
+        && data.status in ['new', 'reviewed', 'archived']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /hiring_inquiries/{inquiryId} {
+      // Strictly isolate visitor PII and private hiring messages to the verified portfolio owner
+      allow get: if isValidId(inquiryId) && isVerifiedOwner();
+      allow list: if isVerifiedOwner();
+
+      // Visitors can submit validated inquiries with initial status 'new' and server timestamps
+      allow create: if isValidId(inquiryId)
+        && isValidInquirySchema(incoming())
+        && incoming().status == 'new'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      // Owner can update inquiry review status only (all original submission fields remain immutable)
+      allow update: if isValidId(inquiryId)
+        && isVerifiedOwner()
+        && isValidInquirySchema(incoming())
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && existing().status != 'archived';
+
+      allow delete: if isValidId(inquiryId) && isVerifiedOwner();
+    }
+  }
+}

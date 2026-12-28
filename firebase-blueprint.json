@@ -1,0 +1,80 @@
+{
+  "entities": {
+    "HiringInquiry": {
+      "title": "HiringInquiry",
+      "description": "A hiring, internship, or collaboration inquiry submitted by a portfolio visitor.",
+      "type": "object",
+      "properties": {
+        "senderName": {
+          "type": "string",
+          "description": "Full name of the person reaching out.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "senderEmail": {
+          "type": "string",
+          "format": "email",
+          "description": "Reply email address of the sender.",
+          "minLength": 5,
+          "maxLength": 120,
+          "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+        },
+        "companyOrRole": {
+          "type": "string",
+          "description": "Optional company, organization, or project context.",
+          "minLength": 0,
+          "maxLength": 100
+        },
+        "topic": {
+          "type": "string",
+          "description": "Category of the inquiry.",
+          "enum": [
+            "Hire / Internship",
+            "Open-Source Collab",
+            "Code Feedback",
+            "Say Hello"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "description": "Detailed message from the visitor.",
+          "minLength": 5,
+          "maxLength": 2000
+        },
+        "status": {
+          "type": "string",
+          "description": "Review status managed by the portfolio owner.",
+          "enum": ["new", "reviewed", "archived"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the inquiry was submitted."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the inquiry status was last updated."
+        }
+      },
+      "required": [
+        "senderName",
+        "senderEmail",
+        "companyOrRole",
+        "topic",
+        "message",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/hiring_inquiries/{inquiryId}": {
+      "schema": {
+        "$ref": "#/entities/HiringInquiry"
+      },
+      "description": "Publicly writable (validated) hiring and collaboration inquiries; readable and manageable strictly by the verified portfolio owner."
+    }
+  }
+}
